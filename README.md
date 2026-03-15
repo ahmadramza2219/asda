@@ -1,204 +1,87 @@
-# Kidney-Disease-Classification-Deep-learning-project
+﻿<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kidney%20Disease%20Classification%20DL&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
+</div>
 
-## workflow
+# Kidney-Disease-Classification-DL
 
-1. Update config.yaml
-2. Update secrets.yaml [Optional]
-3. Update params.yaml
-4. Update the entity
-5. Update the configuration manager in project configuration
-6. Update the components
-7. Update the pipeline
-8. Update the main.py
-9. Update the dvc.yaml
-10. app.py
-
-How to run?
-
-STEPS:
-
-Clone the repository
-
-    '''bash
-
-    git clone https://github.com/Ahmed2797/Kidney-Disease-Classification-Deep-learning-project.git
-    
-
-    '''
-
-STEP 01- Create a conda environment after opening the repository
-
-    '''bash
-    conda create -n kidney python=3.12
-
-    conda config --set auto_activate_base false
-
-    conda activate kidney
-
-    conda deactivate
-
-    deactivate  # Linux/Mac
-
-    '''
-
-STEP 02- install the requirements
-
-    '''bash
-    pip install -r requirements.txt
-
-    pip install python-multipart
-
-    '''
-
-sudo apt  install tree
-
-terminal >> tree -L 3
-
-Project Structure
-
-.
-├── app.py
-├── artifacts
-│   └── data_ingestion
-│       ├── data.zip
-│       └── kidney-ct-scan-image
-├── Kidney_Disease_Classification.egg-info
-│   ├── dependency_links.txt
-│   ├── PKG-INFO
-│   ├── requires.txt
-│   ├── SOURCES.txt
-│   └── top_level.txt
-├── notex.txt
-├── project
-│   ├── cloud
-│   │   └── __init__.py
-│   ├── components
-│   │   ├── data_ingestion.py
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   ├── configeration
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   ├── constants
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   ├── entity
-│   │   ├── config.py
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   ├── exception
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   ├── __init__.py
-│   ├── logger
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   ├── pipeline
-│   │   ├── 1_data_ingestion_pipeline.py
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   ├── __pycache__
-│   │   └── __init__.cpython-312.pyc
-│   └── utils
-│       ├── __init__.py
-│       └── __pycache__
-├── README.md
-├── recsearch
-│   ├── 0_try.ipynb
-│   └── 1_data_ingestion.ipynb
-├── requirements.txt
-├── setup.py
-├── templates.sh
-└── yamlfile
-    ├── config.yaml
-    ├── param.yaml
-    ├── __pycache__
-    │   └── __init__.cpython-312.pyc
-    └── secrets.yaml
-
-## Data Url
-
-    data_url = 'https://drive.google.com/file/d/1RhMp1TyTY4YLVjMhCzAM7SqzMlSnn-Ib/view?usp=sharing'
-
-    file_id = data_url.split('/')[-2]
-
-## DVC cmd
-
-    '''bash
-    dvc init
-
-    dvc repro
-
-    dvc dag
-
-    '''
-
-## MLflow
-
-    https://mlflow.org/docs/latest/ml/
-
-## Dagshub
-
-    https://dagshub.com/docs/integration_guide/mlflow_tracking/
-
-    export MLFLOW_TRACKING_URI= https://dagshub.com/Ahmed2797/Kidney-Disease-Classification-Deep-learning-project.mlflow
-
-    export MLFLOW_TRACKING_USERNAME= Ahmed2797
-
-    export MLFLOW_TRACKING_PASSWORD= 466cd6e40b4463c19cee521d93d34f35fb915367
-    
-
-## AWS-CICD-Deployment-with-Github-Actions
-
-1. Login to AWS console.
-2. Create IAM user for deployment
-
-### with specific access
-
-1. EC2 access : It is virtual machine
-
-2. ECR: Elastic Container registry to save your docker image in aws
-
-### Description: About the deployment
-
-1. Build docker image of the source code
-
-2. Push your docker image to ECR
-
-3. Launch Your EC2
-
-4. Pull Your image from ECR in EC2
-
-5. Lauch your docker image in EC2
-
-### Policy
-
-1. AmazonEC2ContainerRegistryFullAccess
-
-2. AmazonEC2FullAccess
-
+End-to-end kidney disease classification using deep learning with MLOps pipeline, Docker containerization and CI/CD deployment.
 
 ---
 
-## 📬 Contact
+## Project Status: âœ… COMPLETE & READY FOR DEPLOYMENT
 
-**Hafiz Abdul Rehman**
-
-- 📧 Email: hafizrehman3321@gmail.com
-- 💼 LinkedIn: [Hafiz Abdul Rehman](https://linkedin.com/in/hafiz-abdul-rehman-9990ab329)
-- 🐙 GitHub: [Abdul-Insighht](https://github.com/Abdul-Insighht)
+![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/=social)
+![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/=social)
 
 ---
 
-## 🌟 Show Your Support
+## ðŸ› ï¸ Tech Stack
 
-If you find this project helpful, please consider:
-
-- ⭐ **Starring** this repository
-- 🔄 **Sharing** with others
-- 🐛 **Reporting** issues
-- 💡 **Suggesting** improvements
+```
+Python, TensorFlow, Docker, MLOps, CI/CD, DVC
+```
 
 ---
 
-<p align="center">Made with ❤️ by <b>Hafiz Abdul Rehman</b></p>
+## ðŸš€ Getting Started
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/Abdul-Insighht/Kidney-Disease-Classification-DL.git
+cd Kidney-Disease-Classification-DL
+```
+
+2. **Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+3. **Run the project**
+```bash
+python main.py
+```
+
+---
+
+## â­ Quick Links
+
+â­ [Star this repo](https://github.com/Abdul-Insighht/Kidney-Disease-Classification-DL) â€¢ ðŸ› [Report Bug](https://github.com/Abdul-Insighht/Kidney-Disease-Classification-DL/issues) â€¢ ðŸ’¡ [Request Feature](https://github.com/Abdul-Insighht/Kidney-Disease-Classification-DL/issues)
+
+---
+
+Made with â¤ï¸ using Python & AI Technologies â€” Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
+
+---
+
+## ðŸ‘¤ Author
+
+<table>
+<tr>
+<td>
+
+**Hafiz Abdul Rehman**  
+[Abdul-Insighht](https://github.com/Abdul-Insighht) Â· he/him  
+**Data Science Specialist | AI Agent & Agentic AI Developer**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
+
+</td>
+</tr>
+</table>
+
+---
+
+## ðŸ“„ License
+
+This project is licensed under the **MIT License**.
+
+---
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+</div>
+
+<div align="center">
+  <sub>â­ï¸ From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> â€” Passionate about AI, ML, and solving real-world problems</sub>
+</div>
